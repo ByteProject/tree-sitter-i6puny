@@ -3,11 +3,26 @@
 A Tree-sitter grammar for Inform 6, the classic interactive-fiction
 programming language for the Infocom Z-machine and Glulx.
 
-The grammar is named for the LANGUAGE. It parses Inform 6 and nothing
-else: PunyInform, the Inform 6 standard library, and the DM4 library are
-vocabulary on top of the language, and they live in the consuming
-editor's queries, not in this parser. A plain Inform 6 integration can
-use this grammar untouched.
+The grammar aims to cover the language as thoroughly as the *Inform
+Designer's Manual, 4th edition* (DM4) documents it: directives and their
+case-insensitivity, object declarations with the arrow tree, routines and
+their locals, `Verb` grammar tables, print rules, dictionary words and
+their `//p` markers, string escapes, conditional compilation, and the
+`@opcode` assembly layer for both the Z-machine and Glulx.
+
+It is named for the LANGUAGE, and it parses the language only. Library
+vocabulary is not the parser's business: the Inform 6 Standard Library
+and PunyInform are sets of names on top of Inform 6, and they belong in
+the consuming editor's queries, where adding one is a single line rather
+than a parser rebuild. That split is deliberate, and it means a plain
+Inform 6 integration can use this grammar untouched.
+
+The editor integration built on it, [Inform 6 x
+PunyInform](https://github.com/ByteProject/zed-i6puny) for Zed,
+highlights the Inform 6 Standard Library and adds first-class support for
+[PunyInform](https://github.com/johanberntsson/PunyInform), the minimal
+Inform 6 library by Fredrik Ramsberg and Johan Berntsson aimed at 8-bit
+machines.
 
 It is built for highlighting rather than for a full structural parse.
 Declaration heads are structural, so their names can be coloured and
