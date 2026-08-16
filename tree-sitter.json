@@ -1,0 +1,21 @@
+{
+  "grammars": [
+    {
+      "name": "i6puny",
+      "camelcase": "I6Puny",
+      "scope": "source.inform6",
+      "path": ".",
+      "file-types": ["inf", "h"],
+      "first-line-regex": "^\\s*(!|System_file\\b|Constant\\b|Include\\b|Object\\b|Class\\b|Global\\b|Array\\b|Attribute\\b|Property\\b|Replace\\b|Ifn?def\\b)"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Inform 6, the classic interactive-fiction programming language",
+    "authors": [{ "name": "Stefan Vogt", "email": "stefan@8-bit.info" }],
+    "links": {
+      "repository": "https://github.com/ByteProject/tree-sitter-i6puny"
+    }
+  }
+}

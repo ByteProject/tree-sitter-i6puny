@@ -1,0 +1,21 @@
+{
+  "name": "tree-sitter-i6puny",
+  "version": "1.0.0",
+  "description": "Tree-sitter grammar for Inform 6, the classic interactive-fiction programming language",
+  "main": "bindings/node",
+  "keywords": [
+    "parser",
+    "tree-sitter",
+    "inform6",
+    "inform",
+    "punyinform",
+    "interactive-fiction",
+    "z-machine"
+  ],
+  "author": "Stefan Vogt <stefan@8-bit.info>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ByteProject/tree-sitter-i6puny"
+  }
+}
